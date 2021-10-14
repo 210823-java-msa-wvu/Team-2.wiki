@@ -1,4 +1,4 @@
-# # Thursday
+#  Thursday
 ##  Shailendra:
  - Yesterday: Worked on wrapping up project one
  - Today: finish up project one 
