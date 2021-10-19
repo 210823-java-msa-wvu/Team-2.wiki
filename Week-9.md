@@ -15,3 +15,21 @@
  - Yesterday: Worked on P2 uploading to git 
  - Today: Work on P2, learn about microservices
  - Roadblock: No roadblocks
+#  Tuesday
+##  Shailendra:
+ - Yesterday: Work on P2, work with Angular
+ - Today: Work on backend P2, work with Angular
+ - Roadblock: No roadblocks
+## Jorge
+ - Yesterday: Work on P2, learned about Spring, went over Angular
+ - Today: Work on P2 and study for QC
+ - Roadblocks: No roadblocks
+## Alex
+ - Yesterday: Work on P2, learn about Spring, debugged
+ - Today: Do 1 on 1 and debug and learn more Spring
+ - Roadblocks: No roadblocks
+## James
+ - Yesterday: Work on debugging P2, tried to learn more about Angular for project
+ - Today: Learn more about Angular and help with debugging
+ - Roadblock: No roadblocks
+
