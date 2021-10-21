@@ -33,3 +33,21 @@
  - Today: Learn more about Angular and help with debugging
  - Roadblock: No roadblocks
 
+#  Thursday
+##  Shailendra:
+ - Yesterday: Work on P2 and watching Angular videos
+ - Today: Work on cookies or session on P2 and help with Angular
+ - Roadblock: No roadblocks
+## Jorge
+ - Yesterday: Work on Angular for P2 and did QC
+ - Today: Connect front end to back end 
+ - Roadblocks: Trying to connect front end to back end
+## Alex
+ - Yesterday: Work on P2 back end 
+ - Today: Learn angular and work on P2
+ - Roadblocks: No roadblocks
+## James
+ - Yesterday: Work on P2 and QC
+ - Today: Work on P2 and watch Dan's example on Angular
+ - Roadblock: Angular
+
